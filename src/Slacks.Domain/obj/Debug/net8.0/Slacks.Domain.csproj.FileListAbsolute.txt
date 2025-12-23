@@ -1,0 +1,5 @@
+E:\CsharpCoding\LINQworkFlow\src\Slacks.Domain\obj\Debug\net8.0\Slacks.Domain.csproj.AssemblyReference.cache
+E:\CsharpCoding\LINQworkFlow\src\Slacks.Domain\obj\Debug\net8.0\Slacks.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\CsharpCoding\LINQworkFlow\src\Slacks.Domain\obj\Debug\net8.0\Slacks.Domain.AssemblyInfoInputs.cache
+E:\CsharpCoding\LINQworkFlow\src\Slacks.Domain\obj\Debug\net8.0\Slacks.Domain.AssemblyInfo.cs
+E:\CsharpCoding\LINQworkFlow\src\Slacks.Domain\obj\Debug\net8.0\Slacks.Domain.csproj.CoreCompileInputs.cache
